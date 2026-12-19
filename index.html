@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ablekuma Roastery | Specialty Coffee in Accra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Ablekuma Roastery</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="contact.html">Order &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Small-Batch Coffee, Roasted Fresh Daily.</h1>
+          <p>Handpicked beans roasted right in the heart of Ablekuma. Stop by for a cup or order a bag for home brewing.</p>
+          <a href="contact.html" class="btn">Pre-Order Beans</a>
+        </div>
+        <div class="hero-image">
+          <img 
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" 
+            alt="Two freshly brewed lattes served in ceramic cups on a wooden cafe table"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section container">
+      <div class="section-header">
+        <h2>Our Menu</h2>
+        <div class="filter-buttons" role="group" aria-label="Filter menu items">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+          <button class="filter-btn" data-filter="beans">Whole Beans</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="menuGrid">
+        <article class="card" data-category="drinks">
+          <img 
+            src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" 
+            alt="Hot espresso poured into a small white cup"
+          >
+          <div class="card-body">
+            <h3>House Espresso</h3>
+            <p>Rich, chocolatey double shot pulled from our signature roast.</p>
+            <span class="price">GHS 35</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="drinks">
+          <img 
+            src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80" 
+            alt="Tall glass of iced latte with swirling milk and espresso"
+          >
+          <div class="card-body">
+            <h3>Iced Vanilla Latte</h3>
+            <p>Chilled espresso, cold milk, and house-made vanilla syrup.</p>
+            <span class="price">GHS 55</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="beans">
+          <img 
+            src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=600&q=80" 
+            alt="Kraft paper bag of freshly roasted whole coffee beans"
+          >
+          <div class="card-body">
+            <h3>Accra Blend (250g)</h3>
+            <p>Medium roast with notes of dark cocoa and toasted hazelnut.</p>
+            <span class="price">GHS 160</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Ablekuma Roastery. Ablekuma, Accra.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
